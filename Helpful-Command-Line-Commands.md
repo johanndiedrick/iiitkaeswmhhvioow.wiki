@@ -5,3 +5,7 @@
 # Replace spaces with underscores in filenames
 
 ```for file in *; do mv "$file" `echo $file | tr ' ' '_'` ; done```
+
+# Batch convert images to a lower size/quality
+
+```for X in **/*.jpg; do convert "$X" -resize 1754x1175 -strip -quality 86 "$X"; done```
